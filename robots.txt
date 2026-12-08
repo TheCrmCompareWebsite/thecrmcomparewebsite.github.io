@@ -4,4 +4,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://thecrmcomparewebsite.github.io/the-crm-compare-website/sitemap.xml
+Sitemap: https://realestatecrmcompare.com/sitemap.xml
