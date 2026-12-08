@@ -1,0 +1,7 @@
+# robots.txt for thecrmcomparewebsite.github.io
+# Search engines only read robots.txt at the root of a domain, so this file covers the whole
+# site, including Real Estate CRM Compare at /the-crm-compare-website/. Everything may be crawled.
+User-agent: *
+Allow: /
+
+Sitemap: https://thecrmcomparewebsite.github.io/the-crm-compare-website/sitemap.xml
